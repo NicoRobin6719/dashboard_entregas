@@ -1,0 +1,10 @@
+id_entrega,transportadora,regiao,prazo_dias,dias_reais
+302,RotaMax,Sudeste,3,7
+303,ViaCargo,Sul,5,5
+304,FlashLog,Nordeste,4,9
+305,RotaMax,Norte,6,4
+306,ViaCargo,Centro-Oeste,2,6
+307,FlashLog,Sul,5,12
+308,RotaMax,Sul,6,9
+309,ViaCargo,Sudeste,3,4
+310,FlashLog,Norte,5,5
